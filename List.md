@@ -43,7 +43,9 @@ https://www.youtube.com/watch?v=2j3x0VYnehg
 * Lil Pump - Gucci Gang 
 https://www.youtube.com/watch?v=4LfJnj66HVQ 
 * Azealia Banks - 1991
-https://www.youtube.com/watch?v=0oM_9ca8hxE 
+https://www.youtube.com/watch?v=0oM_9ca8hxE
+* Chris Brown - Fine China Dance 1 Take
+https://www.youtube.com/watch?v=3xjEOi3-bfc
 
 
 Other/Animated/Stunts:
