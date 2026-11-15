@@ -46,6 +46,8 @@ https://www.youtube.com/watch?v=4LfJnj66HVQ
 https://www.youtube.com/watch?v=0oM_9ca8hxE
 * Chris Brown - Fine China Dance 1 Take
 https://www.youtube.com/watch?v=3xjEOi3-bfc
+* Bruno Mars - Finesse (Remix) (feat. Cardi B)
+https://www.youtube.com/watch?v=LsoLEjrDogU
 
 
 Other/Animated/Stunts:
