@@ -50,6 +50,8 @@ https://www.youtube.com/watch?v=0oM_9ca8hxE
 https://www.youtube.com/watch?v=3xjEOi3-bfc
 * Bruno Mars - Finesse (Remix) (feat. Cardi B)
 https://www.youtube.com/watch?v=LsoLEjrDogU
+* Doja Cat - Say So
+https://www.youtube.com/watch?v=pok8H_KF1FA 
 
 
 Other/Animated/Stunts:
